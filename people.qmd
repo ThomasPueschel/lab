@@ -44,7 +44,7 @@ title: ""
 
 ---
 
-### DPhil Students
+### Doctoral Students
 
 ```{=html}
 <div class="row g-4">
