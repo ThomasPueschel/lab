@@ -78,6 +78,20 @@ title: ""
     </div>
   </div>
 
+  <div class="col-md-6">
+    <div class="person-card text-start" style="background:var(--blue-light);border-radius:8px;padding:1.5rem;">
+      <img src="images/ambra-figueroa-torrejon.jpg" alt="Ambra Figueroa-Torrejón" style="width:120px;height:120px;object-fit:cover;border-radius:50%;border:3px solid var(--blue-light);margin-bottom:0.8rem;">
+      <h5>Ambra Figueroa-Torrejón</h5>
+      <div class="role">PhD Candidate</div>
+      <p class="bio">Ambra is a biological anthropologist interested in primate evolution and mammalian palaeoecology. Her PhD research focuses on the evolution of primate palaeoecological communities across the Mediterranean region during the Palaeogene, using functional traits and machine learning approaches to reconstruct past climatic conditions and investigate the environmental factors that shaped mammalian communities. Alongside this work, she is interested in the potential of quantitative and computational approaches to develop new ways of investigating past ecological and evolutionary processes. Her research interests also include primate morphological variation and locomotor adaptations, particularly through the application of geometric morphometrics.</p>
+      <p class="bio" style="margin-top:0.6rem;"><strong>Research interests:</strong> Paleoprimatology, palaeoecology, primatology, functional ecology, machine learning</p>
+      <p class="bio" style="margin-top:0.4rem;font-size:0.85rem;color:var(--muted);">MSc Primatology, Universidad de Girona (2022) · BS Biological Anthropology, Universidad de Chile (2020)</p>
+      <div style="margin-top:0.8rem;">
+        <a href="https://orcid.org/0009-0002-9581-7226" target="_blank" class="btn btn-sm btn-outline-secondary me-1">ORCID</a>
+      </div>
+    </div>
+  </div>
+
 </div>
 ```
 
